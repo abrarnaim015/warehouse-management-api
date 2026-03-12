@@ -1,0 +1,49 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# IntelliJ
+out/
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Environment
+.env
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node (just in case tools generate them)
+node_modules/
+
+# Build
+build/
+
+# Test reports
+surefire-reports/
+
+# Coverage
+coverage/
+
+# Application local overrides
+application-local.yml
+application-dev.yml
+context
